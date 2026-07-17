@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Меню — ВИНО лаунж-бар в Бердянске | Кухня, бар, винная коллекция</title>
+<meta name="description" content="Меню лаунж-бара «Вино» в Бердянске: авторская кухня, паста, горячее, десерты, коктейли на ферментации, винная коллекция со всего света, крепкий алкоголь и паровые миксы.">
+<meta name="theme-color" content="#100C0E">
+<link rel="icon" href="assets/img/logo-white.png">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Меню — ВИНО лаунж-бар">
+<meta property="og:description" content="Авторская кухня, коктейли на ферментации, вина со всего света и паровые миксы.">
+<meta property="og:image" content="assets/video/hero-poster.jpg">
+<meta property="og:locale" content="ru_RU">
+
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="page-menu">
+
+<a class="skip" href="#main">К основному содержанию</a>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="frame" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="nav__in">
+    <a class="nav__logo" href="index.html" aria-label="ВИНО лаунж-бар — на главную">
+      <img src="assets/img/logo-white.png" alt="ВИНО лаунж-бар" width="1208" height="568">
+    </a>
+
+    <nav class="nav__links" aria-label="Основная навигация">
+      <a href="index.html#about">О нас</a>
+      <a href="index.html#craft">Кухня и бар</a>
+      <a class="is-here" href="menu.html" aria-current="page">Меню</a>
+      <a href="index.html#wine">Вино</a>
+      <a href="index.html#atm">Атмосфера</a>
+      <a href="index.html#contacts">Контакты</a>
+    </nav>
+
+    <div class="nav__act">
+      <a class="nav__tel" href="tel:+79901933900">+7 (990) 193-39-00</a>
+
+      <span class="status" id="status" data-status hidden>
+        <i class="status__dot"></i><span class="status__txt"></span>
+      </span>
+      <button class="btn btn--sm" type="button" data-book>
+        <span>Забронировать</span>
+      </button>
+    </div>
+
+    <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="drawer">
+      <i></i><i></i>
+    </button>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" inert>
+  <nav class="drawer__nav" aria-label="Мобильная навигация">
+    <a href="index.html#about"><span class="drawer__i">01</span> О нас</a>
+    <a href="index.html#craft"><span class="drawer__i">02</span> Кухня и бар</a>
+    <a href="menu.html"><span class="drawer__i">03</span> Меню</a>
+    <a href="index.html#wine"><span class="drawer__i">04</span> Вино</a>
+    <a href="index.html#atm"><span class="drawer__i">05</span> Атмосфера</a>
+    <a href="index.html#contacts"><span class="drawer__i">06</span> Контакты</a>
+  </nav>
+  <div class="drawer__foot">
+    <button class="btn drawer__book" type="button" data-book><span>Забронировать стол</span></button>
+    <a class="drawer__tel" href="tel:+79901933900">+7 (990) 193-39-00</a>
+    <div class="drawer__soc">
+      <a href="https://t.me/vino_brd" target="_blank" rel="noopener">Telegram</a>
+      <a href="https://www.instagram.com/vino_brd" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+
+  <section class="mhero">
+    <div class="wrap">
+      <p class="eyebrow reveal"><i class="eyebrow__ln"></i>Вино лаунж-бар · Бердянск</p>
+      <h1 class="mhero__h1">
+        <span class="ln"><span class="ln__i">Меню</span></span>
+      </h1>
+      <p class="mhero__sub reveal">
+        Авторская кухня бренд-шефа, коктейли на ферментации, вина из девяти регионов мира
+        и паровые миксы. Цены указаны в рублях.
+      </p>
+    </div>
+  </section>
+
+  <nav class="tabs" id="tabs" aria-label="Разделы меню">
+    <div class="tabs__in">
+      <button class="tab is-on" type="button" data-tab="kitchen">Кухня</button>
+      <button class="tab" type="button" data-tab="bar">Бар</button>
+      <button class="tab" type="button" data-tab="wine">Вино</button>
+      <button class="tab" type="button" data-tab="spirits">Крепкий алкоголь</button>
+      <button class="tab" type="button" data-tab="soft">Безалкогольные</button>
+      <button class="tab" type="button" data-tab="steam">Паровые миксы</button>
+    </div>
+  </nav>
+
+  <div class="wrap panels" id="panels">
+
+    <!-- ── КУХНЯ ─────────────────────────────────── -->
+    <section class="panel is-on" data-panel="kitchen">
+
+      <header class="grp">
+        <h2 class="grp__t">Закуски и салаты</h2>
+        <span class="grp__s">Холодные</span>
+      </header>
+
+      <div class="dishes">
+        <article class="dish">
+          <h3 class="dish__n">Рамиро с крем-чиз и фисташками</h3>
+          <p class="dish__d">Сладкие перцы рамиро с нежной кремовой фетой и хрустящими фисташками — яркое и утончённое</p>
+          <p class="dish__p"><b>700</b><span>220 г</span></p>
+        </article>
+
+        <article class="dish">
+          <h3 class="dish__n">Креветки су-вид с авокадо и чипсами</h3>
+          <p class="dish__d">Нежные креветки су-вид, авокадо, вяленые томаты, лайм и хрустящие креветочные чипсы</p>
+          <p class="dish__p"><b>800</b><span>260 г</span></p>
+        </article>
+
+        <article class="dish">
+          <h3 class="dish__n">Манговый всплеск с тунцом</h3>
+          <p class="dish__d">Яркое сочетание свежего тунца и пикантного манго с лёгкой остринкой</p>
+          <p class="dish__p"><b>850</b><span>180 г</span></p>
+        </article>
+
+        <article class="dish dish--star">
+          <h3 class="dish__n">Телятина под тайной тоннато</h3>
+          <p class="dish__d">Нежнейшая телятина под сливочным муссом из тунца, где каждый кусочек — это гармония сочности и изысканного морского акцента</p>
+          <p class="dish__p"><b>900</b><span>200 г</span></p>
+        </article>
+
+        <article class="dish">
+          <h3 class="dish__n">Антипасти с жёлтыми томатами и страчателлой</h3>
+          <p class="dish__d">«Антипасти» — это итальянское слово, которое обозначает закуски или аперитивные блюда</p>
+          <p class="dish__p"><b>650</b><span>180 г</span></p>
+        </article>
+
+        <article class="dish">
+          <h3 class="dish__n">Парма &amp; манго</h3>
+          <p class="dish__d">Тонкие ломтики пармской ветчины с нежным сливочным творожным сыром и сочным манго, дополненные медово-горчичным соусом</p>
+          <p class="dish__p"><b>1100</b><span>170 г</span></p>
+        </article>
+
+        <article class="dish">
+          <h3 class="dish__n">Мясная коллекция</h3>
+          <p class="dish__d">Коллекция отборных мясных деликатесов: чоризо, сыровяленая индейка, пармская ветчина, прошутто, сырокопчёная шейка и вяленые томаты</p>
+          <p class="dish__p"><b>1500</b><span>250 г</span></p>
+        </article>
+
+        <article class="dish">
+          <h3 class="dish__n">Сырная коллекция</h3>
+          <p class="dish__d">Пармезан, Маасдам, MonBlu, Чеддер и Радомер в сопровождении винограда, орехов и натурального мёда</p>
+          <p class="dish__p"><b>1200</b><span>250/40 г</span></p>
+        </article>
+
+        <article class="dish">
+          <h3 class="dish__n">Эгейский бриз</h3>
+          <p class="dish__d">Классические овощи греческого салата, фермерский сыр и оливки — солнечный вкус Греции</p>
+          <p class="dish__p"><b>550</b><span>230 г</span></p>
+        </article>
+
+        <article class="dish dish--star">
+          <h3 class="dish__n">Императорский цезарь</h3>
+          <p class="dish__d">Листья салата, пармезан и классический соус Цезарь</p>
+          <p class="dish__p"><b>850</b><span>с креветками · 260 г</span></p>
+          <p class="dish__p"><b>950</b><span>с лососем · 260 г</span></p>
+        </article>
+      </div>
+
+      <header class="grp">
+        <h2 class="grp__t">Паста и ризотто</h2>
+      </header>
+
+      <div class="dishes">
+        <article class="dish">
+          <h3 class="dish__n">Ньокки «Тартуфо»</h3>
+          <p class="dish__d">Нежные картофельные ньокки с белыми грибами в сливочном соусе с ароматом чёрного трюфеля</p>
+          <p class="dish__p"><b>1100</b><span>250 г</span></p>
+        </article>
+
+        <article class="dish">
+          <h3 class="dish__n">Паппарделле со шпинатом и креветками в соусе том ям</h3>
+          <p class="dish__d">Яркое сочетание нежной пасты, сочных креветок и свежего шпината в пикантном азиатском соусе с цитрусовыми нотами</p>
+          <p class="dish__p"><b>950</b><span>260 г</span></p>
+        </article>
+
+        <article class="dish">
+          <h3 class="dish__n">Ризотто «Морской рассвет»</h3>
+          <p class="dish__d">Нежное ризотто с треской и изысканными морепродуктами, пропитанное ароматом моря и солнечного побережья</p>
+          <p class="dish__p"><b>1200</b><span>300 г</span></p>
+        </article>
+
+        <article class="dish">
+          <h3 class="dish__n">Паста казаречче с нежным куриным филе</h3>
+          <p class="dish__d">Шампиньоны, маслины и соус песто в насыщенном сливочном соусе</p>
+          <p class="dish__p"><b>850</b><span>280 г</span></p>
+        </article>
+      </div>
+
+      <header class="grp">
+        <h2 class="grp__t">Горячее</h2>
+      </header>
+
+      <div class="dishes">
+        <article class="dish dish--star">
+          <h3 class="dish__n">Треска су-вид с соусом том ям</h3>
+          <p class="dish__d">Нежное филе трески, приготовленное методом су-вид, подаётся с сезонными овощами и ароматным соусом том ям. Завершается бальзамической икрой, добавляющей блюду яркий вкусовой акцент</p>
+          <p class="dish__p"><b>1500</b><span>260 г</span></p>
+        </article>
+
+        <article class="dish">
+          <h3 class="dish__n">Креветочный попкорн «Манго-терияки»</h3>
+          <p class="dish__d">Хрустящие креветки в лёгкой панировке, глазированные соусом на основе терияки, спелого манго и апельсина</p>
+          <p class="dish__p"><b>650</b><span>100/40 г</span></p>
+        </article>
+
+        <article class="dish">
+          <h3 class="dish__n">Лосось с ароматным фенхелем и черносливом</h3>
+          <p class="dish__d">Подаётся с насыщенным соусом из дальневосточной креветки</p>
+          <p class="dish__p"><b>2100</b><span>320 г</span></p>
+        </article>
+
+        <article class="dish">
+          <h3 class="dish__n">Лимонная курица су-вид с птитимом</h3>
+          <p class="dish__d">Сочное куриное филе, приготовленное в лимонном маринаде, подаётся с нежной пастой птитим</p>
+          <p class="dish__p"><b>750</b><span>260 г</span></p>
+        </article>
+
+        <article class="dish">
+          <h3 class="dish__n">Сочный медальон из говядины</h3>
+          <p class="dish__d">Поданный с нежным печёным бататом и бальзамической икрой</p>
+          <p class="dish__p"><b>1800</b><span>310 г</span></p>
+        </article>
+
+        <article class="dish dish--star">
+          <h3 class="dish__n">Утиная грудка су-вид с апельсиновым конфи и грушей в вине</h3>
+          <p class="dish__d">Нежная утиная грудка, приготовленная методом су-вид, подаётся с ароматным апельсиновым конфи и томлёной в красном вине грушей</p>
+          <p class="dish__p"><b>1100</b><span>350 г</span></p>
+        </article>
+
+        <article class="dish">
+          <h3 class="dish__n">Говяжья вырезка с перечным соусом</h3>
+          <p class="dish__d">Нежная говяжья вырезка, обжаренная до идеальной степени готовности, подаётся с молодым шпинатом и насыщенным перечным соусом</p>
+          <p class="dish__p"><b>1700</b><span>310 г</span></p>
+        </article>
+
+        <article class="dish">
+          <h3 class="dish__n">Мраморный гурмэ-бургер</h3>
+          <p class="dish__d">Сочная котлета из мраморной говядины, топлёный чеддер, свежий салат и луковый мармелад под фирменным соусом</p>
+          <p class="dish__p"><b>800</b><span>330 г</span></p>
+          <p class="dish__add"><b>+200</b> Картофельное пюре или картофель фри · 100 г</p>
+        </article>
+      </div>
+
+      <header class="grp">
+        <h2 class="grp__t">Десерты</h2>
+      </header>
+
+      <div class="dishes">
+        <article class="dish dish--star">
+          <h3 class="dish__n">Кремовый дуэт ночи и утра «Шоу-подача»</h3>
+          <p class="dish__note">Вино — это вечер, а кофе — утро</p>
+          <p class="dish__d">Нежнейший крем на маскарпоне, бархатистый шоколадный мусс, нотки красного вина и кофе вместе с ягодами и хрустящим миндальным крамблом создают гармонию ночи и утра — настоящий кремовый дуэт</p>
+          <p class="dish__p"><b>900</b><span>210 г</span></p>
+        </article>
+
+        <article class="dish">
+          <h3 class="dish__n">Фисташковый шёпот</h3>
+          <p class="dish__d">Тончайшие листы хрустящего теста филло, нежная творожная начинка с фисташками и яркие ягоды</p>
+          <p class="dish__p"><b>750</b><span>170 г</span></p>
+        </article>
+
+        <article class="dish">
+          <h3 class="dish__n">Груша, томлёная в ароматном белом вине</h3>
+          <p class="dish__d">Нежная страчателла, томлёная груша в белом вине и яркое апельсиновое конфи на белом шоколадном крамбле — элегантный и свежий дуэт</p>
+          <p class="dish__p"><b>700</b><span>280 г</span></p>
+        </article>
+
+        <article class="dish">
+          <h3 class="dish__n">Шоколадный вальс</h3>
+          <p class="dish__d">Нежный заварной крем встречает насыщенный шоколадный ганаш, скрывая внутри авторский брауни с грецким орехом и карамелью</p>
+          <p class="dish__p"><b>750</b><span>250 г</span></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ── БАР ───────────────────────────────────── -->
+    <section class="panel" data-panel="bar" hidden>
+
+      <header class="grp">
+        <h2 class="grp__t">Авторские коктейли</h2>
+        <span class="grp__s">900 · 380 мл</span>
+      </header>
+
+      <div class="dishes">
+        <article class="dish">
+          <h3 class="dish__n">Клубника со сливками</h3>
+          <p class="dish__d">Домашняя содовая «клубника со сливками», водка, земляничное игристое</p>
+        </article>
+        <article class="dish">
+          <h3 class="dish__n">Восточный экспресс</h3>
+          <p class="dish__d">Ром, черимойя-османтус, содовая, воздушный рис в соли из мисо</p>
+        </article>
+        <article class="dish">
+          <h3 class="dish__n">Бородинский тирамису</h3>
+          <p class="dish__d">Квас на кофе и черноплодной рябине, мисо из бородинского хлеба, водка</p>
+        </article>
+        <article class="dish">
+          <h3 class="dish__n">Хвоя и ладан</h3>
+          <p class="dish__d">Джин, хвоя, бузина</p>
+        </article>
+        <article class="dish">
+          <h3 class="dish__n">Баблгам</h3>
+          <p class="dish__d">Бурбон, водный кефир на баблгам</p>
+        </article>
+        <article class="dish">
+          <h3 class="dish__n">Матча матч</h3>
+          <p class="dish__d">Фейхоа, жасмин, водка, матча</p>
+        </article>
+        <article class="dish">
+          <h3 class="dish__n">Русские тропики</h3>
+          <p class="dish__d">Квас на банане и облепихе, водка, мисо из банана, пена из чернёного банана и пало санто</p>
+        </article>
+        <article class="dish">
+          <h3 class="dish__n">Палома</h3>
+          <p class="dish__d">Текила, тибикос розовый кактус и малина, кампари, грейпфрут</p>
+        </article>
+      </div>
+
+      <header class="grp">
+        <h2 class="grp__t">Классические коктейли</h2>
+      </header>
+
+      <div class="cols">
+        <div class="col">
+          <p class="col__k">890</p>
+          <ul class="lines lines--plain">
+            <li class="line"><span class="line__n">Американо</span></li>
+            <li class="line"><span class="line__n">Амаретто сауэр</span></li>
+            <li class="line"><span class="line__n">Чёрный русский</span></li>
+            <li class="line"><span class="line__n">Дайкири</span></li>
+            <li class="line"><span class="line__n">Маргарита</span></li>
+            <li class="line"><span class="line__n">Московский мул</span></li>
+            <li class="line"><span class="line__n">Бэйзил смэш</span></li>
+            <li class="line"><span class="line__n">Виски сауэр</span></li>
+            <li class="line"><span class="line__n">Кловер клаб</span></li>
+          </ul>
+        </div>
+        <div class="col">
+          <p class="col__k">980</p>
+          <ul class="lines lines--plain">
+            <li class="line"><span class="line__n">Апероль спритц</span></li>
+            <li class="line"><span class="line__n">Беллини</span></li>
+            <li class="line"><span class="line__n">Кровавая Мери</span></li>
+            <li class="line"><span class="line__n">Эспрессо мартини</span></li>
+            <li class="line"><span class="line__n">Манхэттен</span></li>
+            <li class="line"><span class="line__n">Негрони</span></li>
+            <li class="line"><span class="line__n">Олд фэшнд</span></li>
+            <li class="line"><span class="line__n">Негрони сбальято</span></li>
+          </ul>
+        </div>
+        <div class="col">
+          <p class="col__k">1200</p>
+          <ul class="lines lines--plain">
+            <li class="line"><span class="line__n">Френч 75</span></li>
+            <li class="line"><span class="line__n">Пенициллин</span></li>
+            <li class="line"><span class="line__n">Порн стар мартини</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <header class="grp">
+        <h2 class="grp__t">Аперитивы</h2>
+      </header>
+
+      <ul class="lines">
+        <li class="line"><span class="line__n">Апероль</span><span class="line__p"><b>500</b><i>50 мл</i></span></li>
+        <li class="line"><span class="line__n">Кампари</span><span class="line__p"><b>550</b><i>50 мл</i></span></li>
+        <li class="line"><span class="line__n">Амаро Монтенегро</span><span class="line__p"><b>800</b><i>150 мл</i></span></li>
+        <li class="line"><span class="line__n">Куантро</span><span class="line__p"><b>600</b><i>150 мл</i></span></li>
+      </ul>
+    </section>
+
+    <!-- ── ВИНО ──────────────────────────────────── -->
+    <section class="panel" data-panel="wine" hidden>
+
+      <header class="grp">
+        <h2 class="grp__t">Игристые вина</h2>
+        <span class="grp__s">125 мл</span>
+      </header>
+      <ul class="lines">
+        <li class="line"><span class="line__n">Просекко Тревизо</span><span class="line__p"><b>780</b></span></li>
+        <li class="line"><span class="line__n">Кава Аула Брют Макабео</span><span class="line__p"><b>950</b></span></li>
+        <li class="line"><span class="line__n">Анри Мартан Креман д’Эльзас</span><span class="line__p"><b>980</b></span></li>
+      </ul>
+
+      <header class="grp">
+        <h2 class="grp__t">Шампанское</h2>
+        <span class="grp__s">750 мл</span>
+      </header>
+      <ul class="lines">
+        <li class="line"><span class="line__n">Мум Кордон Руж Брют</span><span class="line__p"><b>12250</b></span></li>
+        <li class="line"><span class="line__n">Пьер-Жуэ Гранд Брют</span><span class="line__p"><b>18250</b></span></li>
+      </ul>
+
+      <header class="grp">
+        <h2 class="grp__t">Белые вина</h2>
+        <span class="grp__s">150 мл · 750 мл</span>
+      </header>
+      <ul class="lines lines--wine">
+        <li class="line"><span class="line__n">Фортант Шардоне</span><span class="line__p"><b>1000</b></span><span class="line__p"><b>—</b></span></li>
+        <li class="line"><span class="line__n">Павао Эсколья Винью Верде</span><span class="line__p"><b>—</b></span><span class="line__p"><b>2850</b></span></li>
+        <li class="line"><span class="line__n">Коломбель Коломбар Совиньон Блан</span><span class="line__p"><b>—</b></span><span class="line__p"><b>3500</b></span></li>
+        <li class="line"><span class="line__n">Ковалли Пино Гриджио</span><span class="line__p"><b>900</b></span><span class="line__p"><b>3600</b></span></li>
+        <li class="line"><span class="line__n">Мана Ната Хиллс Совиньон Блан</span><span class="line__p"><b>950</b></span><span class="line__p"><b>3700</b></span></li>
+        <li class="line"><span class="line__n">Анри Марте Рислинг</span><span class="line__p"><b>1150</b></span><span class="line__p"><b>4450</b></span></li>
+        <li class="line"><span class="line__n">Турен Совиньон Экспрессьон</span><span class="line__p"><b>—</b></span><span class="line__p"><b>4500</b></span></li>
+        <li class="line"><span class="line__n">Анри Марте Гевюрцтраминер</span><span class="line__p"><b>—</b></span><span class="line__p"><b>4700</b></span></li>
+        <li class="line"><span class="line__n">Ла Кьяра Гави дель Комуне ди Гави</span><span class="line__p"><b>—</b></span><span class="line__p"><b>4800</b></span></li>
+        <li class="line"><span class="line__n">Маззолада Совиньон Блан</span><span class="line__p"><b>—</b></span><span class="line__p"><b>5300</b></span></li>
+        <li class="line"><span class="line__n">Пти Шабли Ролан Лавантюро</span><span class="line__p"><b>—</b></span><span class="line__p"><b>9100</b></span></li>
+        <li class="line"><span class="line__n">Шабли Ролан Лавантюро</span><span class="line__p"><b>—</b></span><span class="line__p"><b>10800</b></span></li>
+      </ul>
+
+      <header class="grp">
+        <h2 class="grp__t">Розовые вина</h2>
+        <span class="grp__s">150 мл</span>
+      </header>
+      <ul class="lines">
+        <li class="line"><span class="line__n">Альма де Чили Розе</span><span class="line__p"><b>550</b></span></li>
+        <li class="line"><span class="line__n">Павао Винью Верде Розе</span><span class="line__p"><b>750</b></span></li>
+        <li class="line"><span class="line__n">Кове Эксиз Кото д’Экс ан Прованс</span><span class="line__p"><b>1150</b></span></li>
+      </ul>
+
+      <header class="grp">
+        <h2 class="grp__t">Красные вина</h2>
+        <span class="grp__s">150 мл · 750 мл</span>
+      </header>
+      <ul class="lines lines--wine">
+        <li class="line"><span class="line__n">Кьянти Уджиано</span><span class="line__p"><b>700</b></span><span class="line__p"><b>2650</b></span></li>
+        <li class="line"><span class="line__n">Пино Нуар Крокис</span><span class="line__p"><b>—</b></span><span class="line__p"><b>3500</b></span></li>
+        <li class="line"><span class="line__n">Коломбель Мерло Таннат</span><span class="line__p"><b>900</b></span><span class="line__p"><b>3500</b></span></li>
+        <li class="line"><span class="line__n">Дани де Вет Пинотаж</span><span class="line__p"><b>950</b></span><span class="line__p"><b>3800</b></span></li>
+        <li class="line"><span class="line__n">Косадо Моралес Ноблеса Темпранильо</span><span class="line__p"><b>1000</b></span><span class="line__p"><b>3850</b></span></li>
+        <li class="line"><span class="line__n">Коломба Бьянко Витезе Неро д’Авола</span><span class="line__p"><b>—</b></span><span class="line__p"><b>3950</b></span></li>
+        <li class="line"><span class="line__n">Фре Пьемонт Гриньолино</span><span class="line__p"><b>—</b></span><span class="line__p"><b>4000</b></span></li>
+        <li class="line"><span class="line__n">Коли Эуганей Рабозо</span><span class="line__p"><b>—</b></span><span class="line__p"><b>4100</b></span></li>
+        <li class="line"><span class="line__n">Делампа Селексьон</span><span class="line__p"><b>—</b></span><span class="line__p"><b>4300</b></span></li>
+        <li class="line"><span class="line__n">Проджекшн Зинфандель</span><span class="line__p"><b>—</b></span><span class="line__p"><b>4350</b></span></li>
+        <li class="line"><span class="line__n">Анри Марте Пино Нуар</span><span class="line__p"><b>—</b></span><span class="line__p"><b>4700</b></span></li>
+        <li class="line"><span class="line__n">М. Шапутье Кот дю Рон Бельрюш</span><span class="line__p"><b>—</b></span><span class="line__p"><b>5000</b></span></li>
+      </ul>
+    </section>
+
+    <!-- ── КРЕПКИЙ АЛКОГОЛЬ ──────────────────────── -->
+    <section class="panel" data-panel="spirits" hidden>
+
+      <header class="grp">
+        <h2 class="grp__t">Виски</h2>
+        <span class="grp__s">50 мл</span>
+      </header>
+
+      <div class="cols">
+        <div class="col">
+          <p class="col__k">Ирландский</p>
+          <ul class="lines">
+            <li class="line"><span class="line__n">Джемесон</span><span class="line__p"><b>550</b></span></li>
+            <li class="line"><span class="line__n">Бушмиллз</span><span class="line__p"><b>550</b></span></li>
+          </ul>
+
+          <p class="col__k">Шотландский купажированный</p>
+          <ul class="lines">
+            <li class="line"><span class="line__n">Баллантайнс Файнест</span><span class="line__p"><b>550</b></span></li>
+            <li class="line"><span class="line__n">Чивас Ригал 12 лет</span><span class="line__p"><b>800</b></span></li>
+            <li class="line"><span class="line__n">Джонни Уокер Блэк Лейбл</span><span class="line__p"><b>900</b></span></li>
+            <li class="line"><span class="line__n">Манки Шолдер</span><span class="line__p"><b>900</b></span></li>
+          </ul>
+        </div>
+
+        <div class="col">
+          <p class="col__k">Шотландский односолодовый</p>
+          <ul class="lines">
+            <li class="line"><span class="line__n">Ардбег 10 лет</span><span class="line__p"><b>1350</b></span></li>
+            <li class="line"><span class="line__n">Лафройг 10 лет</span><span class="line__p"><b>1100</b></span></li>
+            <li class="line"><span class="line__n">Гленливет 12 лет</span><span class="line__p"><b>1000</b></span></li>
+            <li class="line"><span class="line__n">Гленморанджи Ориджинал 10 лет</span><span class="line__p"><b>900</b></span></li>
+            <li class="line"><span class="line__n">Гленфиддик 12 лет</span><span class="line__p"><b>850</b></span></li>
+            <li class="line"><span class="line__n">Гленфиддик 18 лет</span><span class="line__p"><b>240</b></span></li>
+            <li class="line"><span class="line__n">Далмор 12 лет</span><span class="line__p"><b>1700</b></span></li>
+            <li class="line"><span class="line__n">Макаллан Дабл Каск 12 лет</span><span class="line__p"><b>1600</b></span></li>
+            <li class="line"><span class="line__n">Синглтон 12 лет</span><span class="line__p"><b>700</b></span></li>
+          </ul>
+        </div>
+      </div>
+
+      <header class="grp">
+        <h2 class="grp__t">Бурбон</h2>
+        <span class="grp__s">50 мл</span>
+      </header>
+      <ul class="lines">
+        <li class="line"><span class="line__n">Олд Вирджиния</span><span class="line__p"><b>450</b></span></li>
+        <li class="line"><span class="line__n">Джим Бим</span><span class="line__p"><b>500</b></span></li>
+        <li class="line"><span class="line__n">Джим Бим Эппл</span><span class="line__p"><b>500</b></span></li>
+        <li class="line"><span class="line__n">Джим Бим Блэк Черри</span><span class="line__p"><b>550</b></span></li>
+        <li class="line"><span class="line__n">Джек Дениелс Теннесси Хани</span><span class="line__p"><b>650</b></span></li>
+        <li class="line"><span class="line__n">Джек Дениелс Джентльмен Джек</span><span class="line__p"><b>800</b></span></li>
+        <li class="line"><span class="line__n">Мэйкерс Марк</span><span class="line__p"><b>900</b></span></li>
+      </ul>
+
+      <header class="grp">
+        <h2 class="grp__t">Джин</h2>
+        <span class="grp__s">50 мл</span>
+      </header>
+      <ul class="lines">
+        <li class="line"><span class="line__n">Барристер</span><span class="line__p"><b>300</b></span></li>
+        <li class="line"><span class="line__n">Мальфи кон Лимоне</span><span class="line__p"><b>650</b></span></li>
+        <li class="line"><span class="line__n">Манки 47 Шварцвальд Драй Джин</span><span class="line__p"><b>1650</b></span></li>
+      </ul>
+
+      <header class="grp">
+        <h2 class="grp__t">Водка</h2>
+        <span class="grp__s">50 мл</span>
+      </header>
+      <ul class="lines">
+        <li class="line"><span class="line__n">Архангельская</span><span class="line__p"><b>250</b></span></li>
+        <li class="line"><span class="line__n">Ортодокс</span><span class="line__p"><b>300</b></span></li>
+        <li class="line"><span class="line__n">Белуга Нобл</span><span class="line__p"><b>450</b></span></li>
+      </ul>
+
+      <header class="grp">
+        <h2 class="grp__t">Текила</h2>
+        <span class="grp__s">50 мл</span>
+      </header>
+      <ul class="lines">
+        <li class="line"><span class="line__n">Хосе Куэрво Эспесиаль Сильвер</span><span class="line__p"><b>650</b></span></li>
+        <li class="line"><span class="line__n">Дон Хулио Бланко</span><span class="line__p"><b>1250</b></span></li>
+        <li class="line"><span class="line__n">Дон Хулио Репосадо</span><span class="line__p"><b>1400</b></span></li>
+        <li class="line"><span class="line__n">Дон Хулио Репосадо</span><span class="line__p"><b>1450</b></span></li>
+      </ul>
+
+      <header class="grp">
+        <h2 class="grp__t">Ром</h2>
+        <span class="grp__s">50 мл</span>
+      </header>
+      <ul class="lines">
+        <li class="line"><span class="line__n">Гавана Клуб Ориджинал Аньехо 3 года</span><span class="line__p"><b>450</b></span></li>
+        <li class="line"><span class="line__n">Закапа Сэнтэнарио Солера Гран Резерва</span><span class="line__p"><b>1200</b></span></li>
+      </ul>
+
+      <header class="grp">
+        <h2 class="grp__t">Коньяк</h2>
+        <span class="grp__s">50 мл</span>
+      </header>
+      <ul class="lines">
+        <li class="line"><span class="line__n">Хеннесси VS</span><span class="line__p"><b>950</b></span></li>
+        <li class="line"><span class="line__n">Хеннесси VSOP</span><span class="line__p"><b>1400</b></span></li>
+        <li class="line"><span class="line__n">Хеннесси XO</span><span class="line__p"><b>4650</b></span></li>
+      </ul>
+
+      <header class="grp">
+        <h2 class="grp__t">Ликёры</h2>
+      </header>
+      <ul class="lines">
+        <li class="line"><span class="line__n">Ягермайстер</span><span class="line__p"><b>500</b><i>50 мл</i></span></li>
+        <li class="line"><span class="line__n">Бехеровка</span><span class="line__p"><b>550</b><i>50 мл</i></span></li>
+        <li class="line"><span class="line__n">Бейлиз Ориджинал Айриш Крим</span><span class="line__p"><b>550</b><i>750 мл</i></span></li>
+      </ul>
+
+      <header class="grp">
+        <h2 class="grp__t">Пиво бутылочное</h2>
+        <span class="grp__s">600 · 330 мл</span>
+      </header>
+      <ul class="lines lines--plain">
+        <li class="line"><span class="line__n">Leffe Brune</span></li>
+        <li class="line"><span class="line__n">Leffe Blond</span></li>
+        <li class="line"><span class="line__n">Corona Cero <i>безалкогольное</i></span></li>
+      </ul>
+    </section>
+
+    <!-- ── БЕЗАЛКОГОЛЬНЫЕ ────────────────────────── -->
+    <section class="panel" data-panel="soft" hidden>
+
+      <header class="grp">
+        <h2 class="grp__t">Безалкогольные коктейли</h2>
+        <span class="grp__s">480 · 300 мл &nbsp;·&nbsp; 1200 · 1000 мл</span>
+      </header>
+
+      <div class="dishes">
+        <article class="dish">
+          <h3 class="dish__n">Земляника со сливками</h3>
+          <p class="dish__d">Домашняя пробиотическая газировка из земляники</p>
+        </article>
+        <article class="dish">
+          <h3 class="dish__n">Жасмин фейхоа</h3>
+          <p class="dish__d">Жасмин, фейхоа, зелёный чай</p>
+        </article>
+        <article class="dish">
+          <h3 class="dish__n">Памела</h3>
+          <p class="dish__d">Розовый кактус, цитрус, пало санто</p>
+        </article>
+        <article class="dish">
+          <h3 class="dish__n">Пробиотик кофе тоник</h3>
+          <p class="dish__d">Квас на черноплодной рябине и колд брю кофе, тоник</p>
+        </article>
+        <article class="dish">
+          <h3 class="dish__n">Гуанчжоу ча</h3>
+          <p class="dish__d">Лимон сяншуй, китайский чай</p>
+        </article>
+      </div>
+
+      <header class="grp">
+        <h2 class="grp__t">Авторский чай</h2>
+        <span class="grp__s">760 · 700 мл</span>
+      </header>
+
+      <div class="dishes">
+        <article class="dish">
+          <h3 class="dish__n">Южный</h3>
+          <p class="dish__d">Фейхоа, жасмин, зелёное яблоко</p>
+        </article>
+        <article class="dish">
+          <h3 class="dish__n">Таиланд</h3>
+          <p class="dish__d">Маракуйя, кокос, каламанси, апельсин</p>
+        </article>
+        <article class="dish">
+          <h3 class="dish__n">Ягодка</h3>
+          <p class="dish__d">Малина, черноплодная рябина, роза</p>
+        </article>
+        <article class="dish">
+          <h3 class="dish__n">Здравый</h3>
+          <p class="dish__d">Облепиха, имбирь, мёд, апельсин</p>
+        </article>
+        <article class="dish">
+          <h3 class="dish__n">Марокканский</h3>
+          <p class="dish__d">Ассам, мята, специи</p>
+          <p class="dish__p"><b>590</b><span>700 мл</span></p>
+        </article>
+      </div>
+
+      <div class="cols">
+        <div class="col">
+          <p class="col__k">Чай <i>250 · 500 мл</i></p>
+          <ul class="lines lines--plain">
+            <li class="line"><span class="line__n">Ассам Хармутти</span></li>
+            <li class="line"><span class="line__n">Молочный улун</span></li>
+            <li class="line"><span class="line__n">Жасминовый сад</span></li>
+            <li class="line"><span class="line__n">Сенча</span></li>
+            <li class="line"><span class="line__n">Крымский сбор</span></li>
+          </ul>
+
+          <p class="col__k">Матча <i>450 · 380 мл</i></p>
+          <ul class="lines lines--plain">
+            <li class="line"><span class="line__n">Фейхоа</span></li>
+            <li class="line"><span class="line__n">Малина</span></li>
+          </ul>
+        </div>
+
+        <div class="col">
+          <p class="col__k">Кофе</p>
+          <ul class="lines">
+            <li class="line"><span class="line__n">Двойной эспрессо</span><span class="line__p"><b>200</b></span></li>
+            <li class="line"><span class="line__n">Американо</span><span class="line__p"><b>250</b></span></li>
+            <li class="line"><span class="line__n">Капучино</span><span class="line__p"><b>280</b></span></li>
+            <li class="line"><span class="line__n">Латте</span><span class="line__p"><b>280</b></span></li>
+            <li class="line"><span class="line__n">Флэт уайт</span><span class="line__p"><b>280</b></span></li>
+            <li class="line"><span class="line__n">Бамбл</span><span class="line__p"><b>450</b></span></li>
+          </ul>
+        </div>
+
+        <div class="col">
+          <p class="col__k">Миксеры и вода</p>
+          <ul class="lines">
+            <li class="line"><span class="line__n">Кока-кола</span><span class="line__p"><b>380</b><i>330 мл</i></span></li>
+            <li class="line"><span class="line__n">Кока-кола <i>без сахара</i></span><span class="line__p"><b>380</b><i>330 мл</i></span></li>
+            <li class="line"><span class="line__n">Тоник</span><span class="line__p"><b>380</b></span></li>
+            <li class="line"><span class="line__n">Red Bull</span><span class="line__p"><b>450</b></span></li>
+            <li class="line"><span class="line__n">EDIS <i>газ. / негаз.</i></span><span class="line__p"><b>380</b><i>500 мл</i></span></li>
+          </ul>
+
+          <p class="col__k">Сок <i>200 мл</i></p>
+          <ul class="lines">
+            <li class="line"><span class="line__n">Апельсин</span><span class="line__p"><b>220</b></span></li>
+            <li class="line"><span class="line__n">Вишня</span><span class="line__p"><b>220</b></span></li>
+            <li class="line"><span class="line__n">Яблоко</span><span class="line__p"><b>220</b></span></li>
+          </ul>
+
+          <p class="col__k">Фреш</p>
+          <ul class="lines">
+            <li class="line"><span class="line__n">Апельсин</span><span class="line__p"><b>320</b><i>750 мл</i></span></li>
+            <li class="line"><span class="line__n">Грейпфрут</span><span class="line__p"><b>250</b><i>750 мл</i></span></li>
+            <li class="line"><span class="line__n">Морковь</span><span class="line__p"><b>360</b><i>900 мл</i></span></li>
+            <li class="line"><span class="line__n">Яблоко</span><span class="line__p"><b>360</b><i>900 мл</i></span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── ПАРОВЫЕ МИКСЫ ─────────────────────────── -->
+    <section class="panel" data-panel="steam" hidden>
+
+      <header class="grp">
+        <h2 class="grp__t">Паровые коктейли</h2>
+        <span class="grp__s">Сигарные, фруктовые и парфюмерные вкусы</span>
+      </header>
+
+      <div class="cols">
+        <div class="col">
+          <p class="col__k">Классика</p>
+          <ul class="lines">
+            <li class="line"><span class="line__n">Классический</span><span class="line__p"><b>2000</b></span></li>
+            <li class="line"><span class="line__n">Сигарный</span><span class="line__p"><b>3000</b></span></li>
+          </ul>
+
+          <p class="col__k">Фруктовые чаши <i>грейпфрут · гранат · ананас</i></p>
+          <ul class="lines">
+            <li class="line"><span class="line__n">Классическая</span><span class="line__p"><b>3000</b></span></li>
+            <li class="line"><span class="line__n">Сигарная</span><span class="line__p"><b>4000</b></span></li>
+          </ul>
+        </div>
+
+        <div class="col">
+          <p class="col__k">Perfume</p>
+          <ul class="lines">
+            <li class="line"><span class="line__n">Perfume</span><span class="line__p"><b>5000</b></span></li>
+            <li class="line"><span class="line__n">Классический mix</span><span class="line__p"><b>4000</b></span></li>
+            <li class="line"><span class="line__n">Сигарный mix</span><span class="line__p"><b>4500</b></span></li>
+          </ul>
+
+          <p class="col__k">WTO</p>
+          <ul class="lines">
+            <li class="line"><span class="line__n">WTO</span><span class="line__p"><b>3500</b></span></li>
+            <li class="line"><span class="line__n">Добавка WTO</span><span class="line__p"><b>1000</b></span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <section class="mcta">
+    <div class="wrap mcta__in">
+      <p class="mcta__t">Забронируйте стол — <em>и мы всё подготовим</em></p>
+      <button class="btn" type="button" data-book><span>Забронировать стол</span></button>
+    </div>
+  </section>
+
+</main>
+
+<!-- ── Модальное окно брони ───────────────────────── -->
+<div class="modal" id="modal" hidden>
+  <div class="modal__veil" data-close></div>
+
+  <div class="modal__win" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal__x" type="button" data-close aria-label="Закрыть">
+      <i></i><i></i>
+    </button>
+
+    <div class="modal__body">
+      <p class="eyebrow"><i class="eyebrow__ln"></i>Бронирование</p>
+      <h2 class="modal__t" id="modalTitle">Забронировать <em>стол</em></h2>
+      <p class="modal__sub">Оставьте заявку — мы перезвоним и подтвердим бронь.</p>
+
+      <form class="form" id="bookForm" novalidate>
+        <div class="form__row">
+          <div class="field">
+            <label class="field__l" for="fName">Имя <i>*</i></label>
+            <input class="field__i" id="fName" name="name" type="text" autocomplete="name"
+                   placeholder="Как к вам обращаться" required minlength="2">
+            <span class="field__e" data-err></span>
+          </div>
+
+          <div class="field">
+            <label class="field__l" for="fTel">Телефон <i>*</i></label>
+            <input class="field__i" id="fTel" name="phone" type="tel" autocomplete="tel"
+                   placeholder="+7 (___) ___-__-__" required inputmode="tel">
+            <span class="field__e" data-err></span>
+          </div>
+        </div>
+
+        <div class="form__row form__row--3">
+          <div class="field">
+            <label class="field__l" for="fDate">Дата <i>*</i></label>
+            <input class="field__i" id="fDate" name="date" type="date" required>
+            <span class="field__e" data-err></span>
+          </div>
+
+          <div class="field">
+            <label class="field__l" for="fTime">Время <i>*</i></label>
+            <input class="field__i" id="fTime" name="time" type="time" required
+                   min="11:00" max="23:00" step="900" value="19:00">
+            <span class="field__e" data-err></span>
+          </div>
+
+          <div class="field">
+            <label class="field__l" for="fGuests">Гостей <i>*</i></label>
+            <select class="field__i" id="fGuests" name="guests" required>
+              <option value="1">1 гость</option>
+              <option value="2" selected>2 гостя</option>
+              <option value="3">3 гостя</option>
+              <option value="4">4 гостя</option>
+              <option value="5">5 гостей</option>
+              <option value="6">6 гостей</option>
+              <option value="7+">7 и больше</option>
+            </select>
+            <span class="field__e" data-err></span>
+          </div>
+        </div>
+
+        <fieldset class="field field--chips">
+          <legend class="field__l">Повод <i class="field__opt">по желанию</i></legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="occasion" value="Просто отдых" checked><span>Просто отдых</span></label>
+            <label class="chip"><input type="radio" name="occasion" value="День рождения"><span>День рождения</span></label>
+            <label class="chip"><input type="radio" name="occasion" value="Свидание"><span>Свидание</span></label>
+            <label class="chip"><input type="radio" name="occasion" value="Компания"><span>Компания</span></label>
+            <label class="chip"><input type="radio" name="occasion" value="Паровые миксы"><span>Паровые миксы</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label class="field__l" for="fNote">Пожелания <i class="field__opt">по желанию</i></label>
+          <textarea class="field__i field__i--area" id="fNote" name="note" rows="2"
+                    placeholder="Столик у окна, прочие пожелания..."></textarea>
+        </div>
+
+        <button class="btn form__go" type="submit"><span>Отправить заявку</span></button>
+
+        <p class="form__legal">
+          Нажимая кнопку, вы соглашаетесь на обработку персональных данных.
+          Или просто позвоните: <a href="tel:+79901933900">+7 (990) 193-39-00</a>
+        </p>
+      </form>
+    </div>
+
+    <div class="modal__done" id="bookDone" hidden>
+      <div class="done__ic" aria-hidden="true"></div>
+      <h2 class="modal__t">Заявка <em>готова</em></h2>
+      <p class="modal__sub" id="doneMsg"></p>
+      <pre class="done__txt" id="doneTxt"></pre>
+      <div class="done__act">
+        <a class="btn" id="doneTg" href="https://t.me/vino_brd" target="_blank" rel="noopener">
+          <span>Отправить в Telegram</span>
+        </a>
+        <a class="btn btn--ghost" href="tel:+79901933900"><span>Позвонить</span></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <img class="foot__logo" src="assets/img/logo-white.png" alt="ВИНО лаунж-бар" width="1208" height="568" loading="lazy">
+    <div class="foot__cols">
+      <div class="foot__col">
+        <p class="foot__k">Адрес</p>
+        <p>г. Бердянск, ул. Горбенко, 20</p>
+      </div>
+      <div class="foot__col">
+        <p class="foot__k">Часы</p>
+        <p>Ежедневно 11:00 — 23:00</p>
+      </div>
+      <div class="foot__col">
+        <p class="foot__k">Контакты</p>
+        <p><a href="tel:+79901933900">+7 (990) 193-39-00</a></p>
+        <p><a href="mailto:vinobrd@yandex.ru">vinobrd@yandex.ru</a></p>
+      </div>
+      <div class="foot__col">
+        <p class="foot__k">Мы в сети</p>
+        <p><a href="https://t.me/vino_brd" target="_blank" rel="noopener">Telegram</a></p>
+        <p><a href="https://www.instagram.com/vino_brd" target="_blank" rel="noopener">Instagram</a></p>
+      </div>
+    </div>
+    <div class="foot__btm">
+      <p class="foot__cp">© <span id="year">2026</span> ВИНО лаунж-бар · Бердянск</p>
+      <p class="foot__by">Сделано компанией
+        <a href="https://rocket-ads.ru/" target="_blank" rel="noopener">RocketADS</a>
+      </p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
